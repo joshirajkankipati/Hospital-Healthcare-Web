@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakshmi Care Hospital – Multispeciality Hospital, Vijayawada</title>
+  <meta name="description" content="Lakshmi Care Hospital: 24/7 emergency care, specialist doctors, diagnostics and online appointment booking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Emergency strip -->
+  <div class="emergency-bar">
+    <p>Emergency? Our casualty department is open 24 hours.</p>
+    <a href="tel:108">Call ambulance: 108</a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span>Lakshmi Care <small>Hospital</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#departments">Departments</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#services">Services</a>
+      <a href="#health">Health tips</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="#appointment">Book appointment</a>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero with booking card -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Care that starts with listening.</h1>
+        <p>A 300-bed multispeciality hospital with 40 specialists, round-the-clock emergency care and a diagnostics lab under one roof.</p>
+        <ul class="hero-facts">
+          <li><strong>24/7</strong> Emergency and ICU</li>
+          <li><strong>40+</strong> Specialist doctors</li>
+          <li><strong>25 yrs</strong> Serving the region</li>
+        </ul>
+      </div>
+
+      <form class="quick-book" action="#appointment">
+        <h2>Find a doctor</h2>
+        <label for="q-dept">Department</label>
+        <select id="q-dept">
+          <option>Cardiology</option>
+          <option>Orthopaedics</option>
+          <option>Paediatrics</option>
+          <option>Gynaecology</option>
+          <option>Neurology</option>
+          <option>General Medicine</option>
+        </select>
+        <label for="q-date">Preferred date</label>
+        <input type="date" id="q-date">
+        <button class="btn btn-primary" type="submit">Continue to booking</button>
+        <p class="note">Outpatient hours: Mon–Sat, 8:00 am – 8:00 pm</p>
+      </form>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="section-head">
+        <h2>About the hospital</h2>
+        <p>Lakshmi Care began in 1999 as a 30-bed clinic. Today it is an NABH-accredited hospital with modern operating theatres, a 40-bed ICU and a team that treats patients like neighbours.</p>
+      </div>
+      <dl class="about-grid">
+        <div><dt>Address</dt><dd>12, Benz Circle Road,<br>Vijayawada, Andhra Pradesh 520010</dd></div>
+        <div><dt>Visiting hours</dt><dd>Daily, 4:00 pm – 7:00 pm<br>ICU: 5:00 pm – 5:30 pm</dd></div>
+        <div><dt>Accreditation</dt><dd>NABH accredited<br>ISO 9001:2015 certified</dd></div>
+        <div><dt>Insurance</dt><dd>Cashless with major insurers and Aarogyasri</dd></div>
+      </dl>
+    </section>
+
+    <!-- Departments -->
+    <section class="section tinted" id="departments">
+      <div class="section-head">
+        <h2>Departments</h2>
+        <p>Choose a department to see what we treat and when specialists are available.</p>
+      </div>
+      <div class="dept-grid">
+        <article class="dept">
+          <h3>Cardiology</h3>
+          <p>Heart checks, ECG, echo, angiography and angioplasty.</p>
+          <span>Mon–Sat, 9 am – 5 pm</span>
+        </article>
+        <article class="dept">
+          <h3>Orthopaedics</h3>
+          <p>Fractures, joint replacement, sports injuries and physiotherapy.</p>
+          <span>Mon–Sat, 10 am – 6 pm</span>
+        </article>
+        <article class="dept">
+          <h3>Paediatrics</h3>
+          <p>Newborn care, vaccination, growth checks and child illnesses.</p>
+          <span>Daily, 8 am – 8 pm</span>
+        </article>
+        <article class="dept">
+          <h3>Gynaecology</h3>
+          <p>Pregnancy care, safe deliveries, family planning and women's health.</p>
+          <span>Mon–Sat, 9 am – 4 pm</span>
+        </article>
+        <article class="dept">
+          <h3>Neurology</h3>
+          <p>Stroke, epilepsy, migraine, nerve and spine conditions.</p>
+          <span>Mon, Wed, Fri, 11 am – 5 pm</span>
+        </article>
+        <article class="dept">
+          <h3>General Medicine</h3>
+          <p>Fever, diabetes, blood pressure, thyroid and routine check-ups.</p>
+          <span>Daily, 8 am – 8 pm</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="section" id="doctors">
+      <div class="section-head">
+        <h2>Meet our doctors</h2>
+        <p>Every specialist listed here is registered with the Andhra Pradesh Medical Council.</p>
+      </div>
+      <div class="doctor-grid">
+        <article class="doctor">
+          <div class="avatar" aria-hidden="true">RK</div>
+          <h3>Dr. Ramesh Kumar</h3>
+          <p class="role">Senior Cardiologist, MD, DM</p>
+          <p>22 years of experience in interventional cardiology and heart failure care.</p>
+          <p class="avail">Available Mon, Wed, Fri</p>
+        </article>
+        <article class="doctor">
+          <div class="avatar" aria-hidden="true">SP</div>
+          <h3>Dr. Sneha Prasad</h3>
+          <p class="role">Paediatrician, MD</p>
+          <p>15 years caring for newborns and children, with a focus on nutrition and immunisation.</p>
+          <p class="avail">Available daily</p>
+        </article>
+        <article class="doctor">
+          <div class="avatar" aria-hidden="true">AV</div>
+          <h3>Dr. Anil Varma</h3>
+          <p class="role">Orthopaedic Surgeon, MS</p>
+          <p>Specialises in knee and hip replacement and sports injury recovery.</p>
+          <p class="avail">Available Tue, Thu, Sat</p>
+        </article>
+        <article class="doctor">
+          <div class="avatar" aria-hidden="true">LN</div>
+          <h3>Dr. Lakshmi Narayan</h3>
+          <p class="role">Gynaecologist, MD, DGO</p>
+          <p>18 years of experience in high-risk pregnancy and minimally invasive surgery.</p>
+          <p class="avail">Available Mon–Sat</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section tinted" id="services">
+      <div class="section-head">
+        <h2>Medical services</h2>
+        <p>Everything you may need during a visit, so you do not have to go elsewhere.</p>
+      </div>
+      <ul class="service-list">
+        <li><strong>Emergency and trauma</strong> Open 24 hours with ambulance and on-call specialists.</li>
+        <li><strong>Intensive care</strong> 40-bed ICU, including cardiac and neonatal units.</li>
+        <li><strong>Surgery</strong> Six modular operating theatres for general and specialist procedures.</li>
+        <li><strong>Diagnostics</strong> Blood lab, X-ray, CT, MRI and ultrasound with same-day reports.</li>
+        <li><strong>Pharmacy</strong> Open 24 hours, with home delivery within 10 km.</li>
+        <li><strong>Health check-ups</strong> Full-body, senior citizen and executive packages.</li>
+      </ul>
+    </section>
+
+    <!-- Appointment -->
+    <section class="section appointment" id="appointment">
+      <div class="section-head">
+        <h2>Book an appointment</h2>
+        <p>Fill in the form and our team will confirm your slot by phone within two hours during OPD time.</p>
+      </div>
+      <form class="appt-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="email">Email (optional)</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="0" max="120">
+        </div>
+        <div class="field">
+          <label for="dept">Department</label>
+          <select id="dept" name="department" required>
+            <option value="">Select a department</option>
+            <option>Cardiology</option>
+            <option>Orthopaedics</option>
+            <option>Paediatrics</option>
+            <option>Gynaecology</option>
+            <option>Neurology</option>
+            <option>General Medicine</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="doctor">Doctor</label>
+          <select id="doctor" name="doctor">
+            <option>Any available doctor</option>
+            <option>Dr. Ramesh Kumar</option>
+            <option>Dr. Sneha Prasad</option>
+            <option>Dr. Anil Varma</option>
+            <option>Dr. Lakshmi Narayan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Preferred date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="field">
+          <label for="time">Preferred time</label>
+          <select id="time" name="time">
+            <option>Morning (8 am – 12 pm)</option>
+            <option>Afternoon (12 pm – 4 pm)</option>
+            <option>Evening (4 pm – 8 pm)</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="reason">Reason for visit</label>
+          <textarea id="reason" name="reason" rows="3" placeholder="Describe your symptoms or the reason for your visit"></textarea>
+        </div>
+        <div class="full">
+          <button class="btn btn-primary" type="submit">Request appointment</button>
+          <p class="note">For emergencies, do not use this form. Call 108 or come to the casualty department.</p>
+        </div>
+      </form>
+    </section>
+
+    <!-- Health info -->
+    <section class="section tinted" id="health">
+      <div class="section-head">
+        <h2>Health information</h2>
+        <p>Short, practical advice from our doctors.</p>
+      </div>
+      <div class="tips-grid">
+        <article class="tip">
+          <h3>Know the signs of a heart attack</h3>
+          <p>Chest pain or pressure, pain spreading to the arm or jaw, sweating and breathlessness. Call 108 right away and do not drive yourself.</p>
+        </article>
+        <article class="tip">
+          <h3>Stay hydrated in summer</h3>
+          <p>Drink water before you feel thirsty, avoid going out between 12 pm and 3 pm and watch for dizziness or very dark urine.</p>
+        </article>
+        <article class="tip">
+          <h3>Check blood sugar and pressure yearly</h3>
+          <p>Adults over 30 should have both checked once a year, even without symptoms. Early treatment prevents complications.</p>
+        </article>
+        <article class="tip">
+          <h3>Keep children's vaccines on schedule</h3>
+          <p>Bring the vaccination card to every paediatric visit so the doctor can check what is due next.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Emergency contacts -->
+    <section class="section contacts" id="contact">
+      <div class="section-head">
+        <h2>Emergency and contact numbers</h2>
+        <p>Save these numbers on your phone.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact urgent" href="tel:108"><span>Ambulance</span><strong>108</strong></a>
+        <a class="contact urgent" href="tel:112"><span>National emergency</span><strong>112</strong></a>
+        <a class="contact" href="tel:+910000000000"><span>Hospital casualty (24/7)</span><strong>0866 000 0000</strong></a>
+        <a class="contact" href="tel:+910000000001"><span>Appointments</span><strong>0866 000 0001</strong></a>
+        <a class="contact" href="tel:+910000000002"><span>Blood bank</span><strong>0866 000 0002</strong></a>
+        <a class="contact" href="mailto:care@lakshmicare.example"><span>Email</span><strong>care@lakshmicare.example</strong></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Lakshmi Care Hospital</strong>, 12 Benz Circle Road, Vijayawada, Andhra Pradesh 520010</p>
+    <p>This is a sample website. Names, numbers and doctor profiles are placeholders.</p>
+  </footer>
+
+</body>
+</html>
